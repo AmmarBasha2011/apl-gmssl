@@ -1,20 +1,20 @@
 {
-  "name": "gmssl",
-  "package": "gmssl",
-  "version": "1.0.0",
-  "title": "مكتبة gmssl — مكتبة gmssl للغة APL للغة APL",
-  "description": "مكتبة gmssl للغة APL. كلمات عربية للغة APL تلف حزمة gmssl.",
-  "entry": "gmssl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gmssl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gmssl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gmssl"
+ "name": "gmssl",
+ "package": "gmssl",
+ "version": "1.0.0",
+ "title": "مكتبة gmssl للغة APL",
+ "description": "مكتبة gmssl للغة APL. كلمات عربية للغة APL تلف حزمة gmssl.",
+ "entry": "gmssl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gmssl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gmssl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gmssl"
 }
