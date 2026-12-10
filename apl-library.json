@@ -3,7 +3,7 @@
  "package": "gmssl",
  "version": "1.0.0",
  "title": "مكتبة gmssl للغة APL",
- "description": "مكتبة gmssl للغة APL. كلمات عربية للغة APL تلف حزمة gmssl.",
+ "description": "تشفير SM2 وSM3 وSM4 الصيني بأسماء عربية: التوقيع وفكّ التشفير.",
  "entry": "gmssl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
