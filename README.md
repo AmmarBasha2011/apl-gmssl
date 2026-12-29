@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة gmssl للغة APL
 
 مكتبة gmssl للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gmssl`.
